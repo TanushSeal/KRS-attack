@@ -39,7 +39,6 @@ For a step-by-step explanation of the code and the mathematics, see the companio
 | File | Contents |
 |---|---|
 | `krs.hs` | The complete program |
-| `krs-guide.tex` | Companion notes for teaching (LaTeX) |
 | `README.md` | This file |
 
 ## Requirements
@@ -53,10 +52,6 @@ For a step-by-step explanation of the code and the mathematics, see the companio
   - Arch: `sudo pacman -S gmp`
 - No other Haskell packages. `containers` ships with GHC, so Cabal and Stack aren't needed.
 
-**To build the notes (optional)**
-
-- A LaTeX distribution such as TeX Live, with the standard packages `amsmath`, `amsthm`,
-  `listings`, `tikz`, `booktabs`, `hyperref`, `microtype`, `geometry` and `lmodern`.
 
 ## Compiling and running
 
